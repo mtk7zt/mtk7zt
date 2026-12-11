@@ -85,4 +85,3 @@
 </div>
 ```
 
-<p align="center"><sub>Hackathon builds were team projects. Mandate's repository is private; happy to walk through it on request.</sub></p>
